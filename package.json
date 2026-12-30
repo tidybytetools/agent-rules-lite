@@ -1,0 +1,34 @@
+{
+  "name": "agent-rules-lite",
+  "version": "1.0.0",
+  "description": "Write coding-agent rules once and generate CLAUDE.md, Cursor .mdc rules and AGENTS.md that stay in sync. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "agent-rules-lite": "bin/agent-rules-lite.mjs"
+  },
+  "files": [
+    "bin",
+    "rules",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/run-tests.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tidybytetools/agent-rules-lite.git"
+  },
+  "keywords": [
+    "claude-code",
+    "cursor-rules",
+    "agents-md",
+    "claude-md",
+    "ai-coding"
+  ]
+}
